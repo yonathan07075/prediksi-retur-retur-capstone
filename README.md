@@ -4,6 +4,8 @@
 
 **Yonathan Girsang** · A12.2023.07075 · Sistem Informasi · BK-DS-07
 
+**[Coba aplikasi di Streamlit](https://prediksi-retur-retur-capstone-yonathan.streamlit.app/)** &nbsp; · &nbsp; **[Buka notebook di Google Colab](https://colab.research.google.com/drive/1Qdsc5G82v6rTUY23SHSL2CuSwwjw-LDP?usp=sharing)**
+
 [Notebook final Yonathan Girsang](notebooks/Yonathan_Girsang_A12_2023_07075_BK_DS_07_FINALL.ipynb) · [Panduan Colab](#menjalankan-di-google-colab) · [Hasil sembilan eksperimen](#hasil-sembilan-eksperimen) · [Sumber data](https://www.kaggle.com/datasets/muhaldo/bk-ds-ecommerce-return)
 
 Pusat Retur membantu tim operasional menentukan pesanan yang perlu diperiksa lebih dahulu. Aplikasi Streamlit menggunakan 14 informasi yang diperkirakan tersedia saat pesanan dibuat untuk memprediksi apakah pelanggan akan mengajukan retur. Keputusan menerima atau menolak pengajuan tetap berada di tangan tim yang menangani retur.
@@ -11,6 +13,8 @@ Pusat Retur membantu tim operasional menentukan pesanan yang perlu diperiksa leb
 ![Dashboard Pusat Retur dengan formulir pesanan di kiri dan hasil prediksi di kanan](assets/dashboard.png)
 
 ## Mencoba aplikasi
+
+Buka [Pusat Retur di Streamlit](https://prediksi-retur-retur-capstone-yonathan.streamlit.app/) untuk mencoba prediksi tanpa instalasi.
 
 1. Buka **Prediksi → Data contoh → Contoh 11%**. Model memprediksi pelanggan akan mengajukan retur.
 2. Klik **Bandingkan skenario**. Di menu **Simulasi**, pilih **Kenaikan nilai (%)** dan geser nilai B ke 30%. Dengan isian contoh lainnya tetap, prediksi berubah menjadi tidak mengajukan retur.
@@ -63,6 +67,8 @@ Pada Direct Modeling, Random Forest mencapai F1 sebesar 90,65%. Namun, model ini
 Random Forest mendeteksi **673 dari 958 pengajuan** dan melewatkan 285 pengajuan. Model juga menandai 1.052 pesanan yang tidak diajukan retur. Dengan precision 39,01%, sekitar 39 dari 100 pesanan yang ditandai benar-benar memiliki pengajuan. Hasil ini perlu dipertimbangkan bersama kapasitas tim untuk melakukan pemeriksaan.
 
 ## Menjalankan di Google Colab
+
+[Buka langsung notebook final di Colab](https://colab.research.google.com/drive/1Qdsc5G82v6rTUY23SHSL2CuSwwjw-LDP?usp=sharing) dan ikuti langkah 3–5. Jika ingin mengunggah salinan dari GitHub, mulai dari langkah 1.
 
 1. Unduh [notebook final](notebooks/Yonathan_Girsang_A12_2023_07075_BK_DS_07_FINALL.ipynb) dan ekstrak berkas `BK_DS_Ecommerce_Return.csv` dari dataset di atas.
 2. Buka [Google Colab](https://colab.research.google.com/), pilih **File → Upload notebook**, lalu unggah berkas `.ipynb`.
